@@ -1,3 +1,4 @@
+#include <vector>
 /*
  * Copyright (c) 2017-2021, The Linux Foundation. All rights reserved.
  *
